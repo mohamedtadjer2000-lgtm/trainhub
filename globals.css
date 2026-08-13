@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Manrope:wght@400;500;700;800&display=swap");
+
+html,
+body {
+  background: #faf8f4;
+  color: #1b1b2f;
+}
+
+body[dir="rtl"] {
+  font-family: "Tajawal", "Segoe UI", sans-serif;
+}
+
+body[dir="ltr"] {
+  font-family: "Manrope", "Segoe UI", sans-serif;
+}
